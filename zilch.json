@@ -1,0 +1,9 @@
+{
+  "v": 1,
+  "name": "Fixbot",
+  "avatar": "abJaaTOuh8caQaaaa",
+  "preferredColor": "green",
+  "language": "python.3",
+  "game": "table-tennis",
+  "run": "python3 -u ./main.py"
+}
